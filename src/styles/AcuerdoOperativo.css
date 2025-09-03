@@ -1,0 +1,196 @@
+/* AcuerdoOperativo.css - Estilo para la matriz de acuerdos */
+
+.acuerdo-operativo-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+
+.acuerdo-header {
+  text-align: center;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #8d1f1f;
+}
+
+.acuerdo-header h1 {
+  color: #2e5c4d;
+  margin-bottom: 10px;
+  font-size: 1.8rem;
+}
+
+.fecha {
+  color: #666;
+  font-style: italic;
+}
+
+.controles-principales {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.btn-cerrar {
+  background-color: #8d1f1f;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-cerrar:hover {
+  background-color: #a12525;
+}
+
+.btn-guardar {
+  background-color: #2e5c4d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-guardar:hover {
+  background-color: #3a6e5c;
+}
+
+.btn-descargar {
+  background-color: #2c3e50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-descargar:hover {
+  background-color: #34495e;
+}
+
+.tabla-container {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow-x: auto;
+}
+
+.tabla-acuerdos {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+.tabla-acuerdos th {
+  background-color: #2e5c4d;
+  color: white;
+  padding: 12px;
+  text-align: left;
+  font-weight: bold;
+}
+
+.tabla-acuerdos td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  vertical-align: top;
+}
+
+.tabla-acuerdos tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.tabla-acuerdos tr:hover {
+  background-color: #f0f8ff;
+}
+
+.tabla-acuerdos select,
+.tabla-acuerdos input,
+.tabla-acuerdos textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.tabla-acuerdos textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+.tabla-acuerdos input[type="number"] {
+  width: 60px;
+}
+
+.btn-eliminar-fila {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.btn-eliminar-fila:hover:not(:disabled) {
+  background-color: #c0392b;
+}
+
+.btn-eliminar-fila:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.btn-agregar-fila {
+  background-color: #2e5c4d;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  display: block;
+  margin: 0 auto;
+}
+
+.btn-agregar-fila:hover {
+  background-color: #3a6e5c;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .tabla-container {
+    overflow-x: auto;
+  }
+  
+  .tabla-acuerdos {
+    min-width: 1000px;
+  }
+}
+
+@media (max-width: 768px) {
+  .controles-principales {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .controles-principales button {
+    width: 200px;
+  }
+}
